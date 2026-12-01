@@ -7,13 +7,14 @@ interface FAQItem {
 
 interface ServiceFAQProps {
   faq: FAQItem[];
+  heading?: string;
 }
 
-export default function ServiceFAQ({ faq }: ServiceFAQProps) {
+export default function ServiceFAQ({ faq, heading = 'Common Questions' }: ServiceFAQProps) {
   return (
     <div className="mb-14">
       <h3 className="font-serif text-2xl text-center mb-8 text-foreground">
-        Common Questions
+        {heading}
       </h3>
       <div className="flex flex-col gap-5">
         {faq.map((item, idx) => (
