@@ -77,7 +77,23 @@ export default async function ServiceDetailPage({
         eyebrow={`${data.subtitle} • ${locationData.fullName}`}
         title={data.seoH1}
         lead={<em>&ldquo;{data.forWhen}&rdquo;</em>}
-      />
+      >
+        <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4 items-center justify-center">
+          <Link
+            href="/consultation"
+            className="inline-flex items-center justify-center gap-2 font-sans text-[15px] font-semibold tracking-[0.02em] rounded-full min-h-[48px] px-7 bg-primary text-white border-[1.5px] border-primary hover:bg-[#3D6F40] hover:border-[#3D6F40] hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-12px_rgba(71,128,74,0.6)] transition-all duration-300"
+          >
+            Book a Consultation
+          </Link>
+
+          <Link
+            href={locationUrl(location)}
+            className="inline-flex items-center justify-center gap-2 font-sans text-[15px] font-semibold tracking-[0.02em] rounded-full min-h-[48px] px-7 bg-transparent text-foreground border-[1.5px] border-foreground hover:bg-foreground hover:text-white hover:-translate-y-0.5 transition-all duration-300"
+          >
+            Back to {locationData.name} Services
+          </Link>
+        </div>
+      </PageHero>
 
       <section className="py-16 md:py-24">
         <div className="w-full max-w-[920px] mx-auto px-6">
