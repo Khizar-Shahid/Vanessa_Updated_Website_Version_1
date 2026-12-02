@@ -6,6 +6,7 @@ import PageHero from '@/components/ui/PageHero';
 import Eyebrow from '@/components/ui/Eyebrow';
 import OrganicLine from '@/components/ui/OrganicLine';
 import ServiceCardRow from '@/components/services/ServiceCardRow';
+import LocationServicesButton from '@/components/locations/LocationServicesButton';
 
 import { getLocation } from '@/content/locations';
 import { getLocationServices } from '@/content/services';
@@ -206,12 +207,13 @@ export default function LocationLandingContent({
               Book a Consultation
             </Link>
 
-            <Link
+            <LocationServicesButton
               href={locationUrl('coral-gables')}
+              isSamePage={location === 'coral-gables'}
               className="inline-flex items-center justify-center gap-2 font-sans text-[15px] font-semibold tracking-[0.02em] rounded-full min-h-[48px] px-7 bg-transparent text-foreground border-[1.5px] border-foreground hover:bg-foreground hover:text-white hover:-translate-y-0.5 transition-all duration-300"
             >
               Coral Gables Services
-            </Link>
+            </LocationServicesButton>
           </div>
         </div>
       </section>
